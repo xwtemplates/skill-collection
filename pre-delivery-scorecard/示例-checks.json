@@ -1,0 +1,22 @@
+[
+ {
+  "item": "文件真实存在且能打开",
+  "pass": true,
+  "evidence": "ls+file核对,示例图1080x1350"
+ },
+ {
+  "item": "脚本实跑过(不是只看代码)",
+  "pass": true,
+  "evidence": "make_card实跑输出PNG,check_card PASS"
+ },
+ {
+  "item": "数字与来源一致",
+  "pass": true,
+  "evidence": "公式复算容差0.01内"
+ },
+ {
+  "item": "用户看到的版本=最新版",
+  "pass": false,
+  "evidence": ""
+ }
+]
