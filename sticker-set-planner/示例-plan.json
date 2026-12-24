@@ -1,0 +1,86 @@
+{
+ "theme": "元旦跨年",
+ "character": "原创橘猫（示例角色，买家换自己IP）",
+ "items": [
+  {
+   "caption": "新年好",
+   "action": "挥爪拜年",
+   "emotion": "开心"
+  },
+  {
+   "caption": "跨年啦",
+   "action": "举烟花棒",
+   "emotion": "兴奋"
+  },
+  {
+   "caption": "红包拿来",
+   "action": "伸爪",
+   "emotion": "期待"
+  },
+  {
+   "caption": "恭喜发财",
+   "action": "抱金元宝",
+   "emotion": "喜庆"
+  },
+  {
+   "caption": "吃饺子",
+   "action": "夹饺子",
+   "emotion": "满足"
+  },
+  {
+   "caption": "守岁中",
+   "action": "打哈欠撑眼皮",
+   "emotion": "困"
+  },
+  {
+   "caption": "倒计时",
+   "action": "指时钟",
+   "emotion": "紧张"
+  },
+  {
+   "caption": "干杯",
+   "action": "举杯",
+   "emotion": "开心"
+  },
+  {
+   "caption": "愿望成真",
+   "action": "双爪合十",
+   "emotion": "虔诚"
+  },
+  {
+   "caption": "年年有余",
+   "action": "抱鱼",
+   "emotion": "得意"
+  },
+  {
+   "caption": "福到了",
+   "action": "贴福字",
+   "emotion": "认真"
+  },
+  {
+   "caption": "回家啦",
+   "action": "拖行李箱",
+   "emotion": "归心似箭"
+  },
+  {
+   "caption": "放假啦",
+   "action": "躺平伸懒腰",
+   "emotion": "放松"
+  },
+  {
+   "caption": "加班中",
+   "action": "敲键盘",
+   "emotion": "无奈"
+  },
+  {
+   "caption": "收到",
+   "action": "点头敬礼",
+   "emotion": "认真"
+  },
+  {
+   "caption": "晚安",
+   "action": "盖被子",
+   "emotion": "安静"
+  }
+ ]
+}
