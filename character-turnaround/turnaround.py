@@ -16,7 +16,18 @@ def build(s):
           "- [ ] 头身比三视图一致","- [ ] 关键帧生成时带三视图作参考图","- [ ] 漂移的图重生，不凑合交付"]
     return "\n".join(out)
 if __name__=="__main__":
-    s=json.loads(pathlib.Path(sys.argv[1]).read_text())
-    for k in ("name","species","colors","prop","style"):
-        assert s.get(k), f"缺字段 {k}"
+    if len(sys.argv)!=2:
+        print("用法: python3 turnaround.py spec.json",file=sys.stderr); sys.exit(2)
+    try:
+        s=json.loads(pathlib.Path(sys.argv[1]).read_text())
+    except (OSError,json.JSONDecodeError) as e:
+        print(f"错误: 读不了规格文件 {sys.argv[1]}: {e}",file=sys.stderr); sys.exit(2)
+    if not isinstance(s,dict):
+        print("错误: spec.json 顶层必须是对象 {name,species,colors,prop,style}",file=sys.stderr); sys.exit(2)
+    missing=[k for k in ("name","species","colors","prop","style") if not str(s.get(k,"")).strip()]
+    if missing:
+        print("错误: 缺字段 "+"、".join(missing),file=sys.stderr); sys.exit(2)
+    h=s.get("height_cm")
+    if h is not None and not (isinstance(h,(int,float)) and not isinstance(h,bool) and h>0):
+        print("错误: height_cm 必须是正数(厘米),不填则同框比例图高度显示 ?",file=sys.stderr); sys.exit(2)
     print(build(s))
