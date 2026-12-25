@@ -3,9 +3,20 @@
 用法: python3 comment.py --topic "京东年终奖" --count 10
      python3 comment.py --check "扣1抽奖送福利"
 """
-import argparse, sys
+import argparse, re, sys
 
-BANNED = ["扣1", "抽奖", "互赞", "互关", "刷量", "买粉", "关注我", "点关注", "私信领", "加微信", "引流"]
+BANNED = ["扣1", "扣一", "评论1", "回复1", "抽奖", "互赞", "互关", "刷量", "买粉", "关注我", "点关注", "私信领", "加微信", "引流"]
+# 英文违规互动（大小写不敏感；含连字符/空格变体）
+BANNED_EN = [
+    ("giveaway", r"\bgiveaways?\b"),
+    ("follow-for-follow", r"\bfollow[\s\-]*for[\s\-]*follow\b|\bf4f\b|\bfollow4follow\b"),
+    ("like-for-like", r"\blike[\s\-]*for[\s\-]*like\b|\bl4l\b"),
+    ("comment 1", r"\b(?:comment|type|drop|reply(?:\s+with)?)\s*[\"\'“”]?\s*1\b"),
+    ("follow me/back", r"\bfollow\s+(?:me|back)\b|\bfollow\s+for\s+(?:a\s+)?follow\b"),
+    ("free/buy followers", r"\b(?:free|buy|bought|fake)\s+followers?\b|\bbuy\s+(?:likes|views|engagement)\b"),
+    ("win prize bait", r"\b(?:like|share|tag|subscribe|follow|comment)\b[^.\n]{0,30}\bto\s+win\b|\bwin\s+(?:a\s+)?prize\b|\bprize\s+draw\b"),
+    ("DM bait", r"\b(?:dm|message)\s+me\s+(?:for|to)\b"),
+]
 QUESTIONS = [
     "你那边{topic}是什么情况？说说你的真实经历",
     "关于{topic}，你最想先弄清哪一件事？",
@@ -30,7 +41,10 @@ QUESTIONS = [
 ]
 
 def check(text):
-    return [w for w in BANNED if w in text]
+    hits = [w for w in BANNED if w in text]
+    low = text.lower()
+    hits += [label for label, pat in BANNED_EN if re.search(pat, low)]
+    return hits
 
 def main():
     p = argparse.ArgumentParser(description="评论区互动涨粉")
@@ -53,7 +67,7 @@ def main():
         print(f"- {q.format(topic=a.topic)}")
     print("\n回复节奏：发布后1小时回前20条（真实回复、追问细节）；"
           "把高质量评论顶上去并在正文补充；24小时汇总评论区新问题做下一条选题。")
-    print("合规：禁扣1/抽奖/互赞互关/诱导关注/私信引流；不刷量；不承诺涨粉。")
+    print("合规：禁扣1/comment 1、抽奖/giveaway、互赞互关/follow-for-follow、诱导关注/私信引流；不刷量；不承诺涨粉。")
 
 if __name__ == "__main__":
     main()

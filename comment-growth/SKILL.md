@@ -5,7 +5,7 @@
 
 ## 为什么付费（差异化）
 - Agensi 同类 engagement/growth skill 在售 $9.99–29.99；本 skill $7（Agensi）/ ¥9.9/月（SkillPay），带内低价。
-- 只做合规真实互动：明确禁扣1/抽奖/互赞互关/诱导关注，脚本真拦截这些词——避开平台处罚是付费价值的一部分。
+- 只做合规真实互动：明确禁扣1/comment 1、抽奖/giveaway、互赞互关/follow-for-follow/like-for-like、诱导关注/follow me，脚本中英双语真拦截（大小写不敏感）——避开平台处罚是付费价值的一部分。
 - 带真工具 comment.py：输入主题输出20条互动问题模板库，`--check` 验任意互动文案。
 - 闭环设计：评论区新问题→下一条选题，让互动直接喂给选题，而不是热闹完就散。
 
@@ -33,9 +33,10 @@
 - `python3 comment.py --topic "京东年终奖" --count 5` → 「你那边京东年终奖是什么情况？说说你的真实经历」等，置顶选经历型，作者先答自己公司的情况。
 - `python3 comment.py --topic "寒潮" --count 5` → 「你觉得寒潮对普通人影响大吗？为什么」「寒潮对你家今年的安排有影响吗？哪方面最明显」。
 - 拦截示例：`python3 comment.py --check "扣1抽奖，关注我领福利"` → 拦截（扣1/抽奖/关注我），退出码2。
+- 英文拦截示例：`python3 comment.py --check "Giveaway! Comment 1 and follow-for-follow"` → 拦截（giveaway/comment 1/follow-for-follow），退出码2。
 
 ## 合规清单（发布前逐项勾）
-- [ ] 无扣1/抽奖/互赞/互关/刷量/买粉（脚本拦截）
+- [ ] 无扣1/comment 1、抽奖/giveaway、互赞互关/follow-for-follow/like-for-like、刷量/买粉/free followers（脚本中英拦截）
 - [ ] 无诱导关注话术（关注我/点关注）、无私信领/加微信引流
 - [ ] 问题真实、不钓鱼：作者真会逐条回，不假装互动
 - [ ] 不在评论区承诺收益/涨粉/办事结果
