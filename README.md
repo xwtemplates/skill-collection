@@ -52,3 +52,18 @@ python3 run_examples.py
 - 示例中的数字均为示例，非真实数值；涉及政策/价格请以当日一手来源为准。
 - 不承诺收益、销量、审核通过；医疗金融类只做信息整理，不给个人建议。
 - 许可证：MIT，见 LICENSE。付费增强模板不在 MIT 公开范围内。
+
+
+## 三平台入口
+
+- **GitHub（免费基础版）**：本仓库，5 个 skill 的免费基础版，MIT 许可证。
+- **Agensi（付费购买）**：见下方 5 条购买入口。
+- **支付宝 SkillPay（付费增强版）**：算账图卡、热点钱包账本稿已在销售中；表情包整套企划过审、角色三视图定妆包、交付前防误报自检仍在审核中。SkillPay 入口链接待确认后补入，此处不提供未经确认的 URL。
+
+### Agensi 购买入口
+
+- 算账图卡：https://agensi.io/skills/suanzhang-card-skill — $9
+- 热点钱包账本稿：https://agensi.io/skills/hotspot-wallet-ledger-post — $7
+- 表情包整套企划过审：https://agensi.io/skills/sticker-set-planner-review-self-check — $7
+- 角色三视图定妆包：https://agensi.io/skills/character-turnaround-sheet-pack — $12
+- 交付前防误报自检：https://agensi.io/skills/pre-delivery-scorecard-no-evidence-no-pass — $12
