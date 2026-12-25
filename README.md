@@ -67,3 +67,15 @@ python3 run_examples.py
 - 表情包整套企划过审：https://agensi.io/skills/sticker-set-planner-review-self-check — $7
 - 角色三视图定妆包：https://agensi.io/skills/character-turnaround-sheet-pack — $12
 - 交付前防误报自检：https://agensi.io/skills/pre-delivery-scorecard-no-evidence-no-pass — $12
+
+
+## 新增涨粉批（2026-12-25）
+
+### 06 热点选题涨粉雷达（`hotspot-radar/`）
+- 免费基础版：SKILL.md + radar.py + 商品页文案.md。付费增强版：SkillPay ¥9.9/月、Agensi $7。不保证涨粉，不承诺流量与收益。
+
+### 07 爆款标题钩子工坊（`title-hook/`）
+- 免费基础版：SKILL.md + hook.py + 商品页文案.md。付费增强版：SkillPay ¥9.9/月、Agensi $7。不保证涨粉，不承诺流量与收益。
+
+### 08 评论区互动涨粉（`comment-growth/`）
+- 免费基础版：SKILL.md + comment.py + 商品页文案.md。付费增强版：SkillPay ¥9.9/月、Agensi $7。不保证涨粉，不承诺流量与收益。
